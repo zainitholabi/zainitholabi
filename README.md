@@ -1,78 +1,48 @@
-<p align="center">
-  <img src="https://media.giphy.com/media/aQCCNezRpb9Hq/giphy.gif" alt="data-banner" width="600" style="border-radius: 15px;"/>
-</p>
+# Ahmad Zaini Tholabi
 
-<h1 align="center">Hi there, I'm Ahmad Zaini Tholabi 👋</h1>
-<h3 align="center">Data Analyst | Predictive Modeling & Spatial Analysis Specialist</h3>
+**Python Automation & Data Reconciliation Engineer**
 
-<p align="center">
-  Currently, I am focused on transforming raw, complex data into strategic business intelligence.
-</p>
+I build automation for messy operational and payment data — reconciling bank, e-wallet, and settlement records against sales data, validating totals before anything is posted, and producing reports that show exactly what matched, what did not, and why.
 
-<br>
+My day-to-day work is in operations analysis and data reconciliation, where a wrong mapping or a duplicated row is not a cosmetic bug. It is money in the wrong place. That is the standard I build to.
 
-<img align="right" alt="Data Analyst working" width="380" src="https://media.giphy.com/media/JWuBH9rCO2uZuHBFpm/giphy.gif" style="border-radius: 20px; margin-left: 20px;" />
+## What I build
 
-<p align="left">
-  I am an enthusiastic Data Analyst with a strong focus on data management and analytics, dedicated to helping stakeholders make accurate, data-driven decisions. 
-  <br><br>
-  By leveraging precise analysis, I uncover key business challenges and develop effective strategies. I continually refine my skills in data processing and visualization to present insights clearly—enabling better decision-making and more impactful results.
-</p>
+- **Payment reconciliation automation** — matching settlement and bank mutation files against transaction and sales records, with discrepancy and duplicate reports
+- **Excel and Google Sheets automation** — cleaning, mapping, and validating operational data with Python instead of manual copy-paste
+- **Report generators** — turning raw exports into structured, print-ready Excel reports with consistent formulas and totals
+- **Data validation pipelines** — schema checks, control totals, and audit logs so bad input fails loudly instead of silently corrupting a report
+- **API and file integrations** — pulling data from APIs and structured files into spreadsheets and internal workflows
 
-<p align="left">
-  <a href="https://linkedin.com/in/zainitholabi" target="blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin" />
-  </a>
-  <a href="mailto:ahmadzaini1908@gmail.com" target="blank">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="email" />
-  </a>
-</p>
+## How I work
 
-<br>
+- **Validation before output.** Control totals and gate checks run first; if the numbers do not reconcile, the process stops and says so.
+- **Duplicates are treated as defects.** Idempotency checks and run ledgers prevent the same record from being processed twice.
+- **Every run leaves a trail.** Audit logs record what was processed, what was skipped, and what needs manual review.
+- **Confidential data stays confidential.** Professional reconciliation work is private by necessity. Public demos in this account use synthetic data only.
 
-<h3 align="left">🛠️ Core Expertise & Tech Stack</h3>
+## Public work
 
-<p align="left">
-  <a href="https://www.python.org/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="45" height="45"/>
-  </a>
-  <a href="https://pandas.pydata.org/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" alt="pandas" width="45" height="45"/>
-  </a>
-  <a href="https://numpy.org/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" alt="numpy" width="45" height="45"/>
-  </a>
-  <a href="https://scikit-learn.org/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" alt="scikit-learn" width="45" height="45"/>
-  </a>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" alt="tensorflow" width="45" height="45"/>
-  
-  <br>
-  <a href="https://www.mysql.com/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="45" height="45"/>
-  </a>
-  <a href="https://cloud.google.com/bigquery" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/googlecloud/googlecloud-original.svg" alt="google-bigquery" width="45" height="45"/>
-  </a>
-   <a href="https://analytics.google.com/" target="_blank">
-    <img src="https://www.vectorlogo.zone/logos/google_analytics/google_analytics-icon.svg" alt="ga4" width="45" height="45"/>
-  </a>
+- **[Project-Analisis-Data](https://github.com/zainitholabi/Project-Analisis-Data)** — exploratory analysis of a public e-commerce dataset with a Streamlit dashboard: data cleaning, aggregation, and visualization in Python.
 
-  <br>
-  <a href="https://powerbi.microsoft.com/" target="_blank">
-     <img src="https://raw.githubusercontent.com/microsoft/PowerBI-Icons/main/SVG/Power-BI.svg" alt="power-bi" width="45" height="45"/>
-  </a>
-  <a href="https://lookerstudio.google.com/" target="_blank">
-    <img src="https://www.vectorlogo.zone/logos/google/google-icon.svg" alt="looker-studio" width="45" height="45"/>
-  </a>
-    <a href="https://www.microsoft.com/en-us/microsoft-365/excel" target="_blank">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/e/e3/Microsoft_Office_Excel_%282019%E2%80%932025%29.svg" alt="excel" width="45" height="45"/>
-  </a>
-</p>
+Public automation demos with synthetic reconciliation data are in progress. The professional systems behind them — daily settlement processing, merchant mapping, and audit tooling — cannot be published, so the demos are being rebuilt from scratch on dummy data.
 
-<h3 align="left">📈 GitHub Analytics</h3>
-<p align="left">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=zainitholabi&theme=radium&hide_border=true" alt="zainitholabi streak stats" />
-</p>
+## Tech stack
 
-<br><br><br><br><br>
+- **Core:** Python, pandas, openpyxl, SQL
+- **Spreadsheets:** Microsoft Excel, Google Sheets (gspread)
+- **Automation:** REST APIs, Playwright, scheduled jobs
+- **Analysis & dashboards:** Jupyter, Streamlit
+- **Also working with:** TypeScript, Git, VS Code
+
+## Background
+
+- Operations Analyst — data reconciliation for payment and settlement operations
+- S.Kom, Informatics (Data Science), Universitas Kristen Satya Wacana, 2025
+- Previously: data analyst intern and AI research assistant intern
+
+## Contact
+
+Open to small, well-scoped automation and reconciliation projects.
+
+- LinkedIn: [linkedin.com/in/zainitholabi](https://linkedin.com/in/zainitholabi)
