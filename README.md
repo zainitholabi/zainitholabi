@@ -21,12 +21,48 @@ My day-to-day work is in operations analysis and data reconciliation, where a wr
 - **Every run leaves a trail.** Audit logs record what was processed, what was skipped, and what needs manual review.
 - **Confidential data stays confidential.** Professional reconciliation work is private by necessity. Public demos in this account use synthetic data only.
 
-## Public work
+## Portfolio overview
 
-- **[payment-reconciliation-demo](https://github.com/zainitholabi/payment-reconciliation-demo)** — sales-vs-settlement reconciliation engine on synthetic data: control-total gate, duplicate detection, late-settlement tracking, and a formatted Excel exception report, with tests.
-- **[Project-Analisis-Data](https://github.com/zainitholabi/Project-Analisis-Data)** — exploratory analysis of a public e-commerce dataset with a Streamlit dashboard: data cleaning, aggregation, and visualization in Python.
+Every service above has a runnable public demo behind it. All demos use
+synthetic data only — the professional systems they are modeled on (daily
+settlement processing, merchant mapping, audit tooling) cannot be published,
+so each demo is rebuilt from scratch on dummy data, with tests.
 
-The professional systems behind the demo — daily settlement processing, merchant mapping, and audit tooling — cannot be published, so the demo is rebuilt from scratch on dummy data.
+```mermaid
+flowchart LR
+    subgraph Services["What I build"]
+        S1["Payment reconciliation"]
+        S2["Excel report automation"]
+        S3["API / file integrations"]
+        S4["Data validation pipelines"]
+        S5["Data analysis & dashboards"]
+    end
+    subgraph Proof["Public proof — click a box"]
+        P1["payment-reconciliation-demo"]
+        P2["excel-report-automation"]
+        P3["api-to-spreadsheet-pipeline"]
+        P4["data-quality-validator"]
+        P5["Project-Analisis-Data"]
+    end
+    S1 --> P1
+    S2 --> P2
+    S3 --> P3
+    S4 --> P4
+    S5 --> P5
+    click P1 "https://github.com/zainitholabi/payment-reconciliation-demo"
+    click P2 "https://github.com/zainitholabi/excel-report-automation"
+    click P3 "https://github.com/zainitholabi/api-to-spreadsheet-pipeline"
+    click P4 "https://github.com/zainitholabi/data-quality-validator"
+    click P5 "https://github.com/zainitholabi/Project-Analisis-Data"
+```
+
+| Project | What it proves | Stack |
+|---|---|---|
+| **[payment-reconciliation-demo](https://github.com/zainitholabi/payment-reconciliation-demo)** | Sales-vs-settlement matching: control-total gate, duplicate detection, late-settlement tracking, Excel exception report | Python, pandas, openpyxl |
+| **[excel-report-automation](https://github.com/zainitholabi/excel-report-automation)** | Raw CSV to formatted multi-sheet Excel report with native chart, conditional formatting, and totals that must tie back to source | Python, pandas, openpyxl |
+| **[api-to-spreadsheet-pipeline](https://github.com/zainitholabi/api-to-spreadsheet-pipeline)** | JSON flattening, schema validation, latest-wins deduplication, quarantine with reasons, idempotent runs with audit log | Python (stdlib-first), openpyxl |
+| **[data-quality-validator](https://github.com/zainitholabi/data-quality-validator)** | Declarative JSON validation rules, Excel exception report, exit codes that gate an automation pipeline | Python, openpyxl |
+| **[Project-Analisis-Data](https://github.com/zainitholabi/Project-Analisis-Data)** | Exploratory analysis of the public Brazilian Olist e-commerce dataset with a Streamlit dashboard | Python, pandas, Streamlit |
 
 ## Tech stack
 
