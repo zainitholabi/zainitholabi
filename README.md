@@ -23,9 +23,10 @@ My day-to-day work is in operations analysis and data reconciliation, where a wr
 
 ## Public work
 
+- **[payment-reconciliation-demo](https://github.com/zainitholabi/payment-reconciliation-demo)** — sales-vs-settlement reconciliation engine on synthetic data: control-total gate, duplicate detection, late-settlement tracking, and a formatted Excel exception report, with tests.
 - **[Project-Analisis-Data](https://github.com/zainitholabi/Project-Analisis-Data)** — exploratory analysis of a public e-commerce dataset with a Streamlit dashboard: data cleaning, aggregation, and visualization in Python.
 
-Public automation demos with synthetic reconciliation data are in progress. The professional systems behind them — daily settlement processing, merchant mapping, and audit tooling — cannot be published, so the demos are being rebuilt from scratch on dummy data.
+The professional systems behind the demo — daily settlement processing, merchant mapping, and audit tooling — cannot be published, so the demo is rebuilt from scratch on dummy data.
 
 ## Tech stack
 
